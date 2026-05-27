@@ -88,7 +88,7 @@ export default function RegisterPage() {
                     <button type="submit" className="w-full p-3 bg-yellow-500 text-white font-bold rounded-md hover:bg-yellow-600 transition-colors">
                         Register
                     </button>
-                    <Link href="/dashboard" className="w-full p-3 bg-blue-500 text-white font-bold rounded-md hover:bg-blue-600 transition-colors block text-center">
+                    <Link href="/login" className="w-full p-3 bg-blue-500 text-white font-bold rounded-md hover:bg-blue-600 transition-colors block text-center">
                         Login
                     </Link>
                 </form>
